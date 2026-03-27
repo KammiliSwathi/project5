@@ -1,0 +1,21 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 300px;
+    height: 300px;
+    border: 10px solid black;
+    background-image: url(./assets.html/Balayya.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.text{
+    display: none;
+    font-size: 20px;
+}
+.container:hover>.text{
+    display: block;
+}
